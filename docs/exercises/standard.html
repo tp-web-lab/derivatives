@@ -285,64 +285,6 @@
   min-inline-size: 0;
 }
 </style>
-<style id="tp-md-toc-styles" data-tp-markdown-style="tp-md-toc-styles">
-details[data-markdown-toc] {
-  background: color-mix(in srgb, Canvas 94%, CanvasText 6%);
-  border: 1px solid color-mix(in srgb, CanvasText 12%, transparent);
-  backdrop-filter: blur(8px);
-  position: relative;
-  z-index: 20;
-}
-
-details[data-markdown-toc] ul {
-  margin-block: 0;
-}
-
-details[data-markdown-toc] li {
-  margin-block: 0.1rem;
-}
-
-details[data-markdown-toc] ul[data-toc-numbered] {
-  list-style: none;
-  padding-inline-start: 1rem;
-}
-
-details[data-markdown-toc] ul[data-toc-numbered] ul[data-toc-numbered] {
-  padding-inline-start: 1rem;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] {
-  float: inline-end;
-  inline-size: min(18rem, 35%);
-  margin-inline-start: 1rem;
-  margin-block: 0 1rem;
-  border-left: none;
-  position: relative;
-  z-index: 20;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc] {
-  position: sticky;
-  inset-block-start: 1rem;
-  z-index: 20;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc][open] {
-  z-index: 100;
-}
-
-@media (max-width: 60rem) {
-  .tp-md-toc-aside[data-markdown-toc-position='end'] {
-    float: none;
-    inline-size: auto;
-    margin-inline-start: 0;
-  }
-
-  .tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc] {
-    position: static;
-  }
-}
-</style>
 <style id="tp-md-layout-styles" data-tp-markdown-style="tp-md-layout-styles">
 .stack {
   display: flex;
@@ -510,76 +452,6 @@ details[data-markdown-toc] ul[data-toc-numbered] ul[data-toc-numbered] {
 
 .card > :last-child {
   margin-block-end: 0;
-}
-</style>
-<style id="tp-md-tables-styles" data-tp-markdown-style="tp-md-tables-styles">
-.tp-md-table {
-  inline-size: 100%;
-  border-collapse: collapse;
-  margin-block: 1rem;
-}
-
-.tp-md-table th,
-.tp-md-table td {
-  padding: 0.5rem 0.75rem;
-  border: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
-  text-align: start;
-  vertical-align: top;
-}
-
-.tp-md-table th {
-  font-weight: 700;
-  background: color-mix(in srgb, CanvasText 8%, Canvas);
-}
-
-.tp-md-table tbody tr:nth-child(even) {
-  background: color-mix(in srgb, CanvasText 4%, Canvas);
-}
-
-.tp-md-table td.tp-md-table-number {
-  text-align: end;
-  font-variant-numeric: tabular-nums;
-}
-
-.tp-md-block-table :where(th, td) > :first-child,
-.tp-md-list-table :where(th, td) > :first-child,
-.tp-md-table :where(td, th) > :first-child {
-  margin-block-start: 0;
-}
-
-.tp-md-block-table :where(th, td) > :last-child,
-.tp-md-list-table :where(th, td) > :last-child,
-.tp-md-table :where(td, th) > :last-child {
-  margin-block-end: 0;
-}
-
-.tp-md-table :where(td, th) :where(ul, ol) {
-  padding-inline-start: 1.5rem;
-  margin-block: 0.5rem;
-}
-
-.tp-md-table :where(td, th) :where(ul, ol) :where(ul, ol) {
-  margin-block: 0.25rem;
-}
-
-table.tp-md-table.tp-md-list-table td ul,
-table.tp-md-table.tp-md-list-table td ol,
-table.tp-md-table.tp-md-list-table th ul,
-table.tp-md-table.tp-md-list-table th ol {
-  list-style-position: outside;
-  padding-inline-start: 2rem;
-  margin-inline-start: 0;
-}
-
-table.tp-md-table.tp-md-list-table td li,
-table.tp-md-table.tp-md-list-table th li {
-  display: list-item;
-  margin-inline-start: 0;
-}
-
-table.tp-md-table.tp-md-list-table td,
-table.tp-md-table.tp-md-list-table th {
-  overflow: visible;
 }
 </style>
 <style id="tp-md-mdviewer-styles" data-tp-markdown-style="tp-md-mdviewer-styles">
@@ -1224,7 +1096,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 <dd>Fonctions usuelles</dd>
 <dt>Answers</dt>
 <dd>
-<ol data-choice-list="tp-md-choice-list-1">
+<ol>
 <li>nulle</li>
 <li><tp-math><span data-tp-math-output="" data-tp-math-source="a" data-tp-math-key="[&quot;a&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.197ex" height="1.025ex" role="img" focusable="false" viewBox="0 -442 529 453" aria-label="a"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="a"><g data-mml-node="mi" data-latex="a"><path data-c="1D44E" d="M498 144C498 153 493 158 482 158C474 158 468 151 465 137C445 58 421 18 394 18C377 18 368 32 368 60C368 73 372 97 381 132L438 357C443 376 445 387 445 392C445 412 434 422 412 422C391 422 377 410 370 387C349 424 319 442 281 442C216 442 159 409 109 343C63 281 40 217 40 150C40 63 91-11 175-11C218-11 260 12 300 58C311 20 345-11 392-11C461-11 482 70 498 144M341 374C350 353 355 339 355 330C355 326 354 321 353 314L304 122C301 111 294 99 285 87C248 41 212 18 177 18C138 18 118 48 118 107C118 131 124 167 136 215C157 300 187 357 224 388C244 405 263 413 282 413C309 413 329 400 341 374Z"></path></g></g></g></svg></mjx-container></span></tp-math></li>
 <li><tp-math><span data-tp-math-output="" data-tp-math-source="nx^{n-1}" data-tp-math-key="[&quot;nx^{n-1}&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="5.844ex" height="1.912ex" role="img" focusable="false" viewBox="0 -833.9 2582.9 844.9" aria-label="nx^{n-1}"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="nx^{n-1}"><g data-mml-node="mi" data-latex="n"><path data-c="1D45B" d="M537 137C514 58 481 18 440 18C427 18 420 28 420 47C420 61 426 84 438 115C478 224 498 296 498 333C498 403 451 442 381 442C322 442 271 416 230 363C222 407 187 442 136 442C80 442 58 390 44 345C34 313 29 294 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 65 299C83 375 106 413 133 413C151 413 160 399 160 371C160 358 155 331 144 290L87 63C84 50 78 24 78 19C78-1 89-11 111-11C130-11 144-1 151 19C153 24 159 49 170 92L191 181L221 295C232 318 249 341 270 365C299 397 335 413 378 413C411 413 427 391 427 348C427 310 406 234 363 120C356 102 353 87 353 74C353 25 390-11 438-11C482-11 517 14 542 64C561 104 571 131 571 144C571 153 566 158 555 158C552 158 537 149 537 137Z"></path></g><g data-mml-node="msup" data-latex="x^{n-1}" transform="translate(600,0)"><g data-mml-node="mi" data-latex="x"><path data-c="1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"></path></g><g data-mml-node="TeXAtom" transform="translate(605,363) scale(0.707)" data-latex="{n-1}" data-mjx-texclass="ORD"><g data-mml-node="mi" data-latex="n"><path data-c="1D45B" d="M537 137C514 58 481 18 440 18C427 18 420 28 420 47C420 61 426 84 438 115C478 224 498 296 498 333C498 403 451 442 381 442C322 442 271 416 230 363C222 407 187 442 136 442C80 442 58 390 44 345C34 313 29 294 29 287C29 278 34 273 45 273C50 273 53 274 56 276C61 285 64 292 65 299C83 375 106 413 133 413C151 413 160 399 160 371C160 358 155 331 144 290L87 63C84 50 78 24 78 19C78-1 89-11 111-11C130-11 144-1 151 19C153 24 159 49 170 92L191 181L221 295C232 318 249 341 270 365C299 397 335 413 378 413C411 413 427 391 427 348C427 310 406 234 363 120C356 102 353 87 353 74C353 25 390-11 438-11C482-11 517 14 542 64C561 104 571 131 571 144C571 153 566 158 555 158C552 158 537 149 537 137Z"></path></g><g data-mml-node="mo" data-latex="-" transform="translate(600,0)"><path data-c="2212" d="M698 270L80 270C64 270 56 263 56 250C56 237 64 230 80 230L698 230C714 230 722 237 722 250C722 262 710 270 698 270Z"></path></g><g data-mml-node="mn" data-latex="1" transform="translate(1378,0)"><path data-c="31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"></path></g></g></g></g></g></svg></mjx-container></span></tp-math></li>
@@ -1246,7 +1118,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 <dd>Remplir chaque espace vide avec une des réponses proposées.</dd>
 <dt>Form</dt>
 <dd>
-<ol data-choice-list="tp-md-choice-list-2">
+<ol>
 <li>
 <p>Une fonction est constante sur l’intervalle <tp-math><span data-tp-math-output="" data-tp-math-source="I" data-tp-math-key="[&quot;I&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.002ex;" xmlns="http://www.w3.org/2000/svg" width="1.124ex" height="1.55ex" role="img" focusable="false" viewBox="0 -684 497 685" aria-label="I"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="I"><g data-mml-node="mi" data-latex="I"><path data-c="1D43C" d="M497 667C497 678 491 683 478 683L349 680L218 683C202 684 194 676 194 659C194 649 205 644 226 644C269 644 290 639 290 630C290 625 289 620 288 615L155 82C150 60 140 47 125 42C118 40 100 39 69 39C44 39 34 38 34 15C34 5 40 0 53 0L181 3L313 0C329-1 337 7 337 23C337 39 325 39 303 39C264 39 240 37 240 53C240 58 241 65 244 75L376 602C381 623 391 636 406 641C413 643 431 644 462 644C486 644 497 645 497 667Z"></path></g></g></g></svg></mjx-container></span></tp-math> <tp-math><span data-tp-math-output="" data-tp-math-source="\Leftrightarrow" data-tp-math-key="[&quot;\\Leftrightarrow&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.045ex;" xmlns="http://www.w3.org/2000/svg" width="2.262ex" height="1.222ex" role="img" focusable="false" viewBox="0 -520 1000 540" aria-label="\Leftrightarrow"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\Leftrightarrow"><g data-mml-node="mo" data-latex="\Leftrightarrow"><path data-c="21D4" d="M965 233C974 236 978 241 978 250C978 259 974 264 965 267C904 284 842 318 781 371C737 410 702 455 675 507C670 516 663 520 654 520C638 520 630 512 630 496C630 494 631 491 632 486C655 442 683 403 715 369L285 369C317 403 345 442 368 486C369 491 370 494 370 496C370 512 362 520 346 520C337 520 330 516 325 507C298 455 263 410 219 371C158 318 96 284 35 267C26 264 22 259 22 250C22 241 26 236 35 233C96 216 158 182 219 129C263 90 298 45 325-7C330-16 337-20 346-20C362-20 370-12 370 4C370 6 369 9 368 14C345 58 317 97 285 131L715 131C683 97 655 58 632 14C631 9 630 6 630 4C630-12 638-20 654-20C663-20 670-16 675-7C702 45 737 90 781 129C842 182 904 216 965 233M766 322C802 293 842 269 887 250C842 231 802 207 766 178L234 178C198 207 158 231 113 250C158 269 198 293 234 322Z"></path></g></g></g></svg></mjx-container></span></tp-math> sa dérivée est <tp-blank></tp-blank> sur <tp-math><span data-tp-math-output="" data-tp-math-source="I" data-tp-math-key="[&quot;I&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.002ex;" xmlns="http://www.w3.org/2000/svg" width="1.124ex" height="1.55ex" role="img" focusable="false" viewBox="0 -684 497 685" aria-label="I"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="I"><g data-mml-node="mi" data-latex="I"><path data-c="1D43C" d="M497 667C497 678 491 683 478 683L349 680L218 683C202 684 194 676 194 659C194 649 205 644 226 644C269 644 290 639 290 630C290 625 289 620 288 615L155 82C150 60 140 47 125 42C118 40 100 39 69 39C44 39 34 38 34 15C34 5 40 0 53 0L181 3L313 0C329-1 337 7 337 23C337 39 325 39 303 39C264 39 240 37 240 53C240 58 241 65 244 75L376 602C381 623 391 636 406 641C413 643 431 644 462 644C486 644 497 645 497 667Z"></path></g></g></g></svg></mjx-container></span></tp-math>.</p>
 </li>
@@ -1270,7 +1142,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 </dd>
 <dt>Solution</dt>
 <dd>
-<ol data-choice-list="tp-md-choice-list-3">
+<ol>
 <li>
 <p>Une fonction est constante sur l’intervalle <tp-math><span data-tp-math-output="" data-tp-math-source="I" data-tp-math-key="[&quot;I&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.002ex;" xmlns="http://www.w3.org/2000/svg" width="1.124ex" height="1.55ex" role="img" focusable="false" viewBox="0 -684 497 685" aria-label="I"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="I"><g data-mml-node="mi" data-latex="I"><path data-c="1D43C" d="M497 667C497 678 491 683 478 683L349 680L218 683C202 684 194 676 194 659C194 649 205 644 226 644C269 644 290 639 290 630C290 625 289 620 288 615L155 82C150 60 140 47 125 42C118 40 100 39 69 39C44 39 34 38 34 15C34 5 40 0 53 0L181 3L313 0C329-1 337 7 337 23C337 39 325 39 303 39C264 39 240 37 240 53C240 58 241 65 244 75L376 602C381 623 391 636 406 641C413 643 431 644 462 644C486 644 497 645 497 667Z"></path></g></g></g></svg></mjx-container></span></tp-math> <tp-math><span data-tp-math-output="" data-tp-math-source="\Leftrightarrow" data-tp-math-key="[&quot;\\Leftrightarrow&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.045ex;" xmlns="http://www.w3.org/2000/svg" width="2.262ex" height="1.222ex" role="img" focusable="false" viewBox="0 -520 1000 540" aria-label="\Leftrightarrow"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\Leftrightarrow"><g data-mml-node="mo" data-latex="\Leftrightarrow"><path data-c="21D4" d="M965 233C974 236 978 241 978 250C978 259 974 264 965 267C904 284 842 318 781 371C737 410 702 455 675 507C670 516 663 520 654 520C638 520 630 512 630 496C630 494 631 491 632 486C655 442 683 403 715 369L285 369C317 403 345 442 368 486C369 491 370 494 370 496C370 512 362 520 346 520C337 520 330 516 325 507C298 455 263 410 219 371C158 318 96 284 35 267C26 264 22 259 22 250C22 241 26 236 35 233C96 216 158 182 219 129C263 90 298 45 325-7C330-16 337-20 346-20C362-20 370-12 370 4C370 6 369 9 368 14C345 58 317 97 285 131L715 131C683 97 655 58 632 14C631 9 630 6 630 4C630-12 638-20 654-20C663-20 670-16 675-7C702 45 737 90 781 129C842 182 904 216 965 233M766 322C802 293 842 269 887 250C842 231 802 207 766 178L234 178C198 207 158 231 113 250C158 269 198 293 234 322Z"></path></g></g></g></svg></mjx-container></span></tp-math> sa dérivée est nulle sur <tp-math><span data-tp-math-output="" data-tp-math-source="I" data-tp-math-key="[&quot;I&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.002ex;" xmlns="http://www.w3.org/2000/svg" width="1.124ex" height="1.55ex" role="img" focusable="false" viewBox="0 -684 497 685" aria-label="I"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="I"><g data-mml-node="mi" data-latex="I"><path data-c="1D43C" d="M497 667C497 678 491 683 478 683L349 680L218 683C202 684 194 676 194 659C194 649 205 644 226 644C269 644 290 639 290 630C290 625 289 620 288 615L155 82C150 60 140 47 125 42C118 40 100 39 69 39C44 39 34 38 34 15C34 5 40 0 53 0L181 3L313 0C329-1 337 7 337 23C337 39 325 39 303 39C264 39 240 37 240 53C240 58 241 65 244 75L376 602C381 623 391 636 406 641C413 643 431 644 462 644C486 644 497 645 497 667Z"></path></g></g></g></svg></mjx-container></span></tp-math>.</p>
 </li>

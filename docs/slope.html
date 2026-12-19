@@ -285,64 +285,6 @@
   min-inline-size: 0;
 }
 </style>
-<style id="tp-md-toc-styles" data-tp-markdown-style="tp-md-toc-styles">
-details[data-markdown-toc] {
-  background: color-mix(in srgb, Canvas 94%, CanvasText 6%);
-  border: 1px solid color-mix(in srgb, CanvasText 12%, transparent);
-  backdrop-filter: blur(8px);
-  position: relative;
-  z-index: 20;
-}
-
-details[data-markdown-toc] ul {
-  margin-block: 0;
-}
-
-details[data-markdown-toc] li {
-  margin-block: 0.1rem;
-}
-
-details[data-markdown-toc] ul[data-toc-numbered] {
-  list-style: none;
-  padding-inline-start: 1rem;
-}
-
-details[data-markdown-toc] ul[data-toc-numbered] ul[data-toc-numbered] {
-  padding-inline-start: 1rem;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] {
-  float: inline-end;
-  inline-size: min(18rem, 35%);
-  margin-inline-start: 1rem;
-  margin-block: 0 1rem;
-  border-left: none;
-  position: relative;
-  z-index: 20;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc] {
-  position: sticky;
-  inset-block-start: 1rem;
-  z-index: 20;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc][open] {
-  z-index: 100;
-}
-
-@media (max-width: 60rem) {
-  .tp-md-toc-aside[data-markdown-toc-position='end'] {
-    float: none;
-    inline-size: auto;
-    margin-inline-start: 0;
-  }
-
-  .tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc] {
-    position: static;
-  }
-}
-</style>
 <style id="tp-md-layout-styles" data-tp-markdown-style="tp-md-layout-styles">
 .stack {
   display: flex;
@@ -510,76 +452,6 @@ details[data-markdown-toc] ul[data-toc-numbered] ul[data-toc-numbered] {
 
 .card > :last-child {
   margin-block-end: 0;
-}
-</style>
-<style id="tp-md-tables-styles" data-tp-markdown-style="tp-md-tables-styles">
-.tp-md-table {
-  inline-size: 100%;
-  border-collapse: collapse;
-  margin-block: 1rem;
-}
-
-.tp-md-table th,
-.tp-md-table td {
-  padding: 0.5rem 0.75rem;
-  border: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
-  text-align: start;
-  vertical-align: top;
-}
-
-.tp-md-table th {
-  font-weight: 700;
-  background: color-mix(in srgb, CanvasText 8%, Canvas);
-}
-
-.tp-md-table tbody tr:nth-child(even) {
-  background: color-mix(in srgb, CanvasText 4%, Canvas);
-}
-
-.tp-md-table td.tp-md-table-number {
-  text-align: end;
-  font-variant-numeric: tabular-nums;
-}
-
-.tp-md-block-table :where(th, td) > :first-child,
-.tp-md-list-table :where(th, td) > :first-child,
-.tp-md-table :where(td, th) > :first-child {
-  margin-block-start: 0;
-}
-
-.tp-md-block-table :where(th, td) > :last-child,
-.tp-md-list-table :where(th, td) > :last-child,
-.tp-md-table :where(td, th) > :last-child {
-  margin-block-end: 0;
-}
-
-.tp-md-table :where(td, th) :where(ul, ol) {
-  padding-inline-start: 1.5rem;
-  margin-block: 0.5rem;
-}
-
-.tp-md-table :where(td, th) :where(ul, ol) :where(ul, ol) {
-  margin-block: 0.25rem;
-}
-
-table.tp-md-table.tp-md-list-table td ul,
-table.tp-md-table.tp-md-list-table td ol,
-table.tp-md-table.tp-md-list-table th ul,
-table.tp-md-table.tp-md-list-table th ol {
-  list-style-position: outside;
-  padding-inline-start: 2rem;
-  margin-inline-start: 0;
-}
-
-table.tp-md-table.tp-md-list-table td li,
-table.tp-md-table.tp-md-list-table th li {
-  display: list-item;
-  margin-inline-start: 0;
-}
-
-table.tp-md-table.tp-md-list-table td,
-table.tp-md-table.tp-md-list-table th {
-  overflow: visible;
 }
 </style>
 <style id="tp-md-mdviewer-styles" data-tp-markdown-style="tp-md-mdviewer-styles">
@@ -1230,7 +1102,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 <dd>Laquelle, ou lesquelles, de ces affirmations représente(nt) une pente de +5% ?</dd>
 <dt>Form</dt>
 <dd>
-<ul data-choice-list="tp-md-choice-list-1">
+<ul>
 <li>On monte de 50 mètres sur une distance de 1000 mètres</li>
 <li>On monte de 5 mètres sur une distance de 100 mètres</li>
 <li>On descend de 5 mètres sur une distance de 100 mètres</li>
@@ -1239,7 +1111,7 @@ mjx-container[jax="SVG"] path[data-c], mjx-container[jax="SVG"] use[data-c] {
 </dd>
 <dt>Feedback</dt>
 <dd>
-<ul data-choice-list="tp-md-choice-list-2">
+<ul>
 <li><tp-math><span data-tp-math-output="" data-tp-math-source="\frac{50}{1000} = 0.5 = 5\%" data-tp-math-key="[&quot;\\frac{50}{1000} = 0.5 = 5\\%&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.816ex;" xmlns="http://www.w3.org/2000/svg" width="4.195ex" height="2.773ex" role="img" focusable="false" viewBox="0 -864.9 1854.2 1225.5" aria-label="\frac{50}{1000} = 0.5 = 5\%"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\frac{50}{1000} = 0.5 = 5\%"><g data-mml-node="mfrac" data-latex="\frac{50}{1000}"><g data-mml-node="mn" transform="translate(573.6,394) scale(0.707)" data-latex="50"><path data-c="35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"></path><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z" transform="translate(500,0)"></path></g><g data-mml-node="mn" transform="translate(220,-345) scale(0.707)" data-latex="1000"><path data-c="31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"></path><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z" transform="translate(500,0)"></path><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z" transform="translate(1000,0)"></path><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z" transform="translate(1500,0)"></path></g><rect width="1614.2" height="60" x="120" y="220"></rect></g></g></g></svg><mjx-break size="4"> </mjx-break><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="5.28ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 2333.8 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\frac{50}{1000} = 0.5 = 5\%"><g data-mml-node="mo" data-latex="="><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mn" data-latex="0.5" transform="translate(1055.8,0)"><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"></path><path data-c="2E" d="M192 53C192 82 168 106 139 106C110 106 86 82 86 53C86 24 110 0 139 0C168 0 192 24 192 53Z" transform="translate(500,0)"></path><path data-c="35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z" transform="translate(778,0)"></path></g></g></g></svg><mjx-break size="4"> </mjx-break><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="5.404ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 2388.8 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\frac{50}{1000} = 0.5 = 5\%"><g data-mml-node="mo" data-latex="="><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mn" data-latex="5" transform="translate(1055.8,0)"><path data-c="35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"></path></g><g data-mml-node="mi" data-latex="\%" transform="translate(1555.8,0)"><path data-c="25" d="M643-56C687-56 721-32 746 17C766 56 776 99 776 147C776 194 766 238 746 278C721 327 686 351 643 351C597 351 560 328 531 282C506 242 494 197 494 148C494 98 506 53 530 14C559-33 596-56 643-56M583 640L148-10C141-20 138-27 138-32C138-48 146-56 162-56C170-56 178-50 185-39L685 706C691 715 694 721 694 726C694 742 686 750 670 750C662 750 654 745 646 735C600 673 538 642 461 642C394 642 333 667 279 717C256 739 231 750 205 750C158 750 121 727 93 681C68 641 56 596 56 547C56 497 68 452 92 413C121 366 158 343 205 343C249 343 283 367 308 416C328 455 338 498 338 546C338 583 332 617 321 649C367 624 414 612 462 612C510 612 550 621 583 640M644 321C677 321 702 299 721 255C736 221 743 185 743 148C743 110 736 74 722 40C703-4 677-26 644-26C619-26 597-5 587 15C571 43 563 87 563 147C563 214 576 281 608 307C620 316 632 321 644 321M206 720C239 720 264 698 283 654C298 620 305 584 305 547C305 509 298 473 284 439C265 395 239 373 206 373C195 373 183 378 171 387C134 415 125 468 125 546C125 613 138 680 170 706C182 715 194 720 206 720Z"></path></g></g></g></svg></mjx-container></span></tp-math></li>
 <li><tp-math><span data-tp-math-output="" data-tp-math-source="\frac{5}{100} = 0.5 = 5\%" data-tp-math-key="[&quot;\\frac{5}{100} = 0.5 = 5\\%&quot;,&quot;latexmath&quot;,false,&quot;&quot;]"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.816ex;" xmlns="http://www.w3.org/2000/svg" width="3.395ex" height="2.773ex" role="img" focusable="false" viewBox="0 -864.9 1500.7 1225.5" aria-label="\frac{5}{100} = 0.5 = 5\%"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\frac{5}{100} = 0.5 = 5\%"><g data-mml-node="mfrac" data-latex="\frac{5}{100}"><g data-mml-node="mn" transform="translate(573.6,394) scale(0.707)" data-latex="5"><path data-c="35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"></path></g><g data-mml-node="mn" transform="translate(220,-345) scale(0.707)" data-latex="100"><path data-c="31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"></path><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z" transform="translate(500,0)"></path><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z" transform="translate(1000,0)"></path></g><rect width="1260.7" height="60" x="120" y="220"></rect></g></g></g></svg><mjx-break size="4"> </mjx-break><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="5.28ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 2333.8 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\frac{5}{100} = 0.5 = 5\%"><g data-mml-node="mo" data-latex="="><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mn" data-latex="0.5" transform="translate(1055.8,0)"><path data-c="30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"></path><path data-c="2E" d="M192 53C192 82 168 106 139 106C110 106 86 82 86 53C86 24 110 0 139 0C168 0 192 24 192 53Z" transform="translate(500,0)"></path><path data-c="35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z" transform="translate(778,0)"></path></g></g></g></svg><mjx-break size="4"> </mjx-break><svg style="vertical-align: -0.566ex;" xmlns="http://www.w3.org/2000/svg" width="5.404ex" height="2.262ex" role="img" focusable="false" viewBox="0 -750 2388.8 1000"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math" data-latex="\frac{5}{100} = 0.5 = 5\%"><g data-mml-node="mo" data-latex="="><path data-c="3D" d="M698 367L80 367C64 367 56 359 56 344C56 329 64 321 80 321L698 321C714 321 722 329 722 344C722 356 711 367 698 367M698 179L80 179C64 179 56 171 56 156C56 141 64 133 80 133L698 133C714 133 722 141 722 156C722 169 711 179 698 179Z"></path></g><g data-mml-node="mn" data-latex="5" transform="translate(1055.8,0)"><path data-c="35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"></path></g><g data-mml-node="mi" data-latex="\%" transform="translate(1555.8,0)"><path data-c="25" d="M643-56C687-56 721-32 746 17C766 56 776 99 776 147C776 194 766 238 746 278C721 327 686 351 643 351C597 351 560 328 531 282C506 242 494 197 494 148C494 98 506 53 530 14C559-33 596-56 643-56M583 640L148-10C141-20 138-27 138-32C138-48 146-56 162-56C170-56 178-50 185-39L685 706C691 715 694 721 694 726C694 742 686 750 670 750C662 750 654 745 646 735C600 673 538 642 461 642C394 642 333 667 279 717C256 739 231 750 205 750C158 750 121 727 93 681C68 641 56 596 56 547C56 497 68 452 92 413C121 366 158 343 205 343C249 343 283 367 308 416C328 455 338 498 338 546C338 583 332 617 321 649C367 624 414 612 462 612C510 612 550 621 583 640M644 321C677 321 702 299 721 255C736 221 743 185 743 148C743 110 736 74 722 40C703-4 677-26 644-26C619-26 597-5 587 15C571 43 563 87 563 147C563 214 576 281 608 307C620 316 632 321 644 321M206 720C239 720 264 698 283 654C298 620 305 584 305 547C305 509 298 473 284 439C265 395 239 373 206 373C195 373 183 378 171 387C134 415 125 468 125 546C125 613 138 680 170 706C182 715 194 720 206 720Z"></path></g></g></g></svg></mjx-container></span></tp-math></li>
 <li>On cherche une pente <em>positive</em> de +5%.</li>
